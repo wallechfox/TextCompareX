@@ -586,7 +586,7 @@
                 const textB = getTextContent(editorBInput);
                 
                 // 如果两个文档都为空，清空输出
-                if (!textA.trim() && !textB.trim()) {
+                if (!textA.trim() || !textB.trim()) {
                     editorAOutput.innerHTML = '';
                     editorBOutput.innerHTML = '';
                     updateWordCount('A', 'output');
